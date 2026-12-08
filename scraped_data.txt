@@ -9,6 +9,7 @@ k5dod5j	Hernan Ibar	Toyota SW4 4x4 7A AT AG269JN	Retiro CERRITO CAR	--	1:00 PM  
 yo6dg7m	Facundo Damian Gallo	Toyota Yaris HB AT AG500BY	Retiro CERRITO CAR	--	5:00 PM  Dec 4, 2026	9:00 AM  Dec 9, 2026	Current
 k3rojj8	Anibal Cataño	Toyota Yaris HB AT AG500BY	Retiro CERRITO CAR	--	12:00 PM  Dec 9, 2026	12:00 PM  Dec 11, 2026	New
 k3rov9m	Lucila Musso	Toyota Yaris HB AT AG708YJ	Retiro CERRITO CAR	--	1:00 PM  Dec 11, 2026	1:00 PM  Dec 15, 2026	New
+l0r1218	ROBERTO RODRÍGUEZ	Toyota ETIOS HB A/T AG350QF	Retiro CERRITO CAR	--	2:00 PM  Dec 11, 2026	1:45 PM  Dec 14, 2026	New
 k90wo9v	Sofia Speluzzi	Toyota Yaris HB AT AG708YK	Retiro CERRITO CAR	--	10:00 AM  Dec 14, 2026	10:00 AM  Jan 15, 2027	New
 ljmz7r7	Marcos Juan Caputo	Toyota Corolla HV AT AI239SV	Retiro CERRITO CAR	--	10:00 AM  Dec 15, 2026	10:00 AM  Dec 18, 2026	New
 k90z3ne	Luis augusto Branca	Toyota SW4 4x4 7A AT AG269JN	Retiro CERRITO CAR	--	11:00 AM  Dec 17, 2026	11:00 AM  Jan 15, 2027	New
