@@ -11,5 +11,5 @@ jobs:
     steps:
       - name: Purgar archivos en jsDelivr
         run: |
-          curl -s "https://jsdelivr.net"
-          curl -s "https://jsdelivr.net"
+          curl -s "https://purge.jsdelivr.net"
+          curl -s "https://purge.jsdelivr.net"
