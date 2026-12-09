@@ -1,0 +1,15 @@
+name: Purgar caché de jsDelivr
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purgar archivos en jsDelivr
+        run: |
+          curl -s "https://jsdelivr.net"
+          curl -s "https://jsdelivr.net"
