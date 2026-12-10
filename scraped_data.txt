@@ -22,6 +22,7 @@ ljmze41	Lucas Bottinelli	Toyota Hilux 4x4 DC AT AG838JY	Retiro CERRITO CAR	--	2:
 kggm1gz	Gerardo Gabriel Franchi	Toyota Etios SD AT AG350QD	Retiro CERRITO CAR	--	1:00 PM  Dec 29, 2026	1:00 PM  Jan 2, 2027	New
 y76373g	Roberto Mario Ortiz	Toyota Yaris HB AT AG500BY	Retiro CERRITO CAR	--	5:00 PM  Dec 29, 2026	5:00 PM  Jan 5, 2027	New
 ynm5pg0	Santiago Brown	Toyota Yaris HB AT AI649UM	Retiro CERRITO CAR	--	6:00 PM  Dec 31, 2026	6:00 PM  Jan 8, 2027	New
+l0r1812	Juan Cruz Lercari	Toyota Yaris HB AT AI545FP	Retiro CERRITO CAR	--	9:00 AM  Jan 4, 2027	6:00 PM  Jan 11, 2027	New
 ljmz5j6	Bryan Velazquez	Toyota Etios SD AT AG350QD	Retiro CERRITO CAR	--	10:00 AM  Jan 4, 2027	6:00 PM  Jan 8, 2027	New
 kgg7w2w	Mariana Bufill	Toyota Yaris HB AT AG500BY	Retiro CERRITO CAR	--	10:30 AM  Jan 14, 2027	11:00 AM  Mar 1, 2027	New
 k1418oz	Augusto Ortiz	Toyota Yaris HB AT AG708YK	Retiro CERRITO CAR	--	10:10 AM  Jan 18, 2027	10:00 AM  Jan 25, 2027	New
