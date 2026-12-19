@@ -6,7 +6,7 @@ y44vqge	Service	Toyota ETIOS HB A/T AG350QF	Retiro CERRITO CAR	--	12:00 PM  Dec 
 lrj2r5v	Service	Toyota Yaris HB AT AG708YJ	Retiro CERRITO CAR	--	5:55 PM  Dec 17, 2026	1:55 PM  Jan 8, 2027	Current
 l0rq7qg	Solange Estefania de los angeles Molina	Toyota Yaris HB AT AI649UN	Retiro CERRITO CAR	--	2:00 PM  Dec 18, 2026	5:30 PM  Jan 4, 2027	Current
 ynm5jmq	Gustavo Javier Maquince	Toyota Etios SD AT AG350QD	Retiro CERRITO CAR	--	6:00 PM  Dec 18, 2026	6:00 PM  Dec 21, 2026	Current
-ldpx6re	Mateo Gaspar	Toyota Yaris HB AT AI649UM	Retiro CERRITO CAR	--	10:00 AM  Dec 19, 2026	10:00 AM  Dec 20, 2026	New
+ldpx6re	Mateo Gaspar	Toyota Yaris HB AT AI649UM	Retiro CERRITO CAR	--	10:00 AM  Dec 19, 2026	10:00 AM  Dec 20, 2026	Pending
 kgg7nw2	Sergio Caballero	Toyota Yaris HB AT AG500BY	Retiro CERRITO CAR	--	10:00 AM  Dec 21, 2026	10:00 AM  Dec 28, 2026	New
 kggm081	Diego León	Toyota Hilux 4x4 DC AT AG838JY	Retiro CERRITO CAR	--	11:00 AM  Dec 21, 2026	11:00 AM  Dec 28, 2026	New
 k3rer38	Service	Toyota Corolla HV AT AI239SV	Retiro CERRITO CAR	--	6:15 PM  Dec 21, 2026	5:15 AM  Dec 22, 2026	New
